@@ -17,7 +17,7 @@
 
 ---
 
-## What is 3DHV?
+## What is 3DHV ?
 
 Ever looked inside a computer and wondered, “What does that bit do?”
 
